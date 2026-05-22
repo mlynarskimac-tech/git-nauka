@@ -1,0 +1,2 @@
+Moj pierwszy plik
+print
